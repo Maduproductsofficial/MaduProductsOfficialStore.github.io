@@ -1,1 +1,1 @@
-# MaduProductsOfficialStore.github.io
+maduproductsofficial.github.io
