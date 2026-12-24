@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover beautiful books, coloring activities and digital products at Madu Products Official.">
+  <title>Madu Products Official | Create • Learn • Grow</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #382044;
+      background: #fff9fd;
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      box-shadow: 0 2px 15px #e9cce555;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo { font-size: 22px; font-weight: 800; color: #922e91; }
+    nav { display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: #49304e; text-decoration: none; font-weight: 600; }
+    nav a:hover { color: #d34ca6; }
+    .hero {
+      padding: 65px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 45px;
+      flex-wrap: wrap;
+      background: linear-gradient(120deg,#ffe5f4,#eee2ff,#fff5fa);
+    }
+    .hero-content { flex: 1; min-width: 270px; }
+    .hero h1 { font-size: clamp(38px,5vw,62px); line-height: 1.15; margin: 15px 0; }
+    .hero h1 span { color: #bd48a5; }
+    .hero p { font-size: 18px; margin-bottom: 25px; }
+    .hero img {
+      width: min(100%,390px);
+      border-radius: 30px;
+      box-shadow: 0 15px 40px #a84a9b33;
+    }
+    .button {
+      display: inline-block;
+      background: #cf48a7;
+      color: white;
+      padding: 13px 26px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: .2s;
+    }
+    .button:hover { background: #922e91; transform: translateY(-2px); }
+    section { padding: 65px 7%; }
+    .section-title { text-align: center; margin-bottom: 35px; }
+    .section-title h2 { font-size: 34px; color: #8c388e; }
+    .section-title p { color: #806b84; }
+    .categories, .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+      gap: 22px;
+    }
+    .category, .product {
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 5px 22px #ad6ba512;
+      border: 1px solid #f5e3f1;
+    }
+    .category .emoji { font-size: 40px; }
+    .category h3, .product h3 { margin: 10px 0; }
+    .product p { color: #786b7d; margin-bottom: 15px; }
+    .product .button { font-size: 14px; }
+    .about {
+      background: #f8eafa;
+      text-align: center;
+    }
+    .about p { max-width: 700px; margin: 12px auto; }
+    .contact { text-align: center; }
+    footer {
+      background: #402044;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+    footer a { color: #ffd4f0; }
+    @media(max-width:600px) {
+      header { justify-content: center; }
+      nav { justify-content: center; gap: 13px; }
+      .hero { text-align: center; padding: 45px 6%; }
+      section { padding: 45px 6%; }
+    }
+
+/* MADU PRODUCTS OFFICIAL - NEW BRAND THEME */
+
+:root {
+  --pink: #f5a6d0;
+  --deep-pink: #d94f9f;
+  --sky-blue: #a8dcf5;
+  --lavender: #d9c5f5;
+  --gold: #e6bf70;
+  --dark: #493052;
+}
+
+body {
+  background: #fff9fd;
+  color: var(--dark);
+}
+
+header {
+  background: linear-gradient(90deg, #fff0f8, #e8f7ff);
+  border-bottom: 2px solid #f5d6eb;
+}
+
+.logo {
+  color: #a63d91;
+}
+
+.hero {
+  background: linear-gradient(
+    120deg,
+    #ffe5f3,
+    #dff4ff,
+    #eee5ff
+  );
+}
+
+.hero img {
+  display: block;
+  max-width: 390px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border: 5px solid white;
+  border-radius: 28px;
+}
+
+.button {
+  background: linear-gradient(90deg, #e65cae, #a878d9);
+}
+
+.button:hover {
+  background: linear-gradient(90deg, #a878d9, #62b9e5);
+}
+
+.category, .product {
+  border: 1px solid #f3d2e8;
+  background: linear-gradient(145deg, #ffffff, #f0faff);
+}
+
+.about {
+  background: linear-gradient(120deg, #ffe8f5, #dff4ff);
+}
+
+footer {
+  background: linear-gradient(110deg, #702d83, #c34c9b, #438fba);
+  color: white;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 17px;
+  border: 1px solid #ffffff88;
+  border-radius: 25px;
+}
+
+.social-links a:hover {
+  background: #ffffff33;
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">👑 Madu Products Official</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p>🌸 Welcome to our little world!</p>
+      <h1>Dream Big.<br><span>Shop Happy.</span> ♡</h1>
+      <p>Discover beautiful books, creative activities and digital products made with love.</p>
+      <a class="button" href="#shop">Explore Our Shop →</a>
+    </div>
+    <img src="madu-founder.png.png"
+         alt="Anime-inspired founder of Madu Products Official"
+         onerror="this.style.display='none'">
+  </section>
+
+  <section id="categories">
+    <div class="section-title">
+      <h2>Explore Our Collections ✨</h2>
+      <p>Something special for everyone!</p>
+    </div>
+    <div class="categories">
+      <div class="category"><div class="emoji">📚</div><h3>Storybooks</h3><p>Magical stories and adventures.</p></div>
+      <div class="category"><div class="emoji">🎨</div><h3>Coloring Books</h3><p>Color, imagine and create.</p></div>
+      <div class="category"><div class="emoji">⭐</div><h3>Activity Books</h3><p>Fun learning activities for kids.</p></div>
+      <div class="category"><div class="emoji">💻</div><h3>Digital Products</h3><p>Discover useful digital creations.</p></div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="section-title">
+      <h2>Our Lovely Products 💗</h2>
+      <p>Find your next favourite digital creation.</p>
+    </div>
+    <div class="products">
+      <article class="product">
+        <div class="emoji">🐱📖</div>
+        <h3>Mimi & Lulu's Magical World</h3>
+        <p>A delightful children's storybook.</p>
+        <a class="button" href="https://maduproductsofficial.gumroad.com/" target="_blank" rel="noopener">Shop Now</a>
+      </article>
+      <article class="product">
+        <div class="emoji">✏️📚</div>
+        <h3>Tracing Activities Book</h3>
+        <p>Read, trace, practise and learn.</p>
+        <a class="button" href="https://maduproductsofficial.gumroad.com/" target="_blank" rel="noopener">Shop Now</a>
+      </article>
+      <article class="product">
+        <div class="emoji">🌷🎨</div>
+        <h3>Vegetables Coloring Book</h3>
+        <p>Creative coloring fun for children.</p>
+        <a class="button" href="https://maduproductsofficial.gumroad.com/" target="_blank" rel="noopener">Shop Now</a>
+      </article>
+      <article class="product">
+        <div class="emoji">🌈⭐</div>
+        <h3>Spring Activity Book</h3>
+        <p>Enjoy fun seasonal activities.</p>
+        <a class="button" href="https://maduproductsofficial.gumroad.com/" target="_blank" rel="noopener">Shop Now</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="section-title"><h2>Meet the Creator ♡</h2></div>
+    <p>Hello! I'm Madiha, the creator behind Madu Products Official.</p>
+    <p>This brand is built with creativity, imagination and love. My dream is to make learning and shopping enjoyable for everyone.</p>
+    <h3>Created With Love By Madiha ❤️</h3>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-title">
+      <h2>Thank You for Being Here! 🌸</h2>
+      <p>Have a question about our products?</p>
+    </div>
+    <a class="button" href="https://maduproductsofficial.gumroad.com/" target="_blank" rel="noopener">Visit Our Store</a>
+  </section>
+</main>
+
+<footer>
+  
+<footer>
+  <h3>👑 Madu Products Official ❤️</h3>
+  <p>Create • Learn • Grow</p>
+  <p>Created With Love By Madiha</p>
+
+  <h3>Follow Our Journey 🌸</h3>
+
+  <div class="social-links">
+    <a href="YOUR_INSTAGRAM_PROFILE_URL"
+       target="_blank" rel="noopener">
+       📸 Instagram
+    </a>
+
+    <a href="https://youtube.com/@maduproductsofficial"
+       target="_blank" rel="noopener">
+       ▶ YouTube
+    </a>
+
+    <a href="YOUR_FACEBOOK_PROFILE_URL"
+       target="_blank" rel="noopener">
+       🔵 Facebook
+    </a>
+  </div>
+
+  <p>Thank you for supporting our little dream! ❤️</p>
+  <p>© 2026 Madu Products Official. All rights reserved.</p>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html>
